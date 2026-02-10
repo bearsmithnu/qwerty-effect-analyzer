@@ -1,0 +1,20 @@
+command line parsing:
+- y, example.txt is good and makes cased output
+- n, example.txt is good and makes non-cased output
+- too many args fails
+- non-letter first arg fails
+- bad filename fails
+- non-readable file fails
+
+reading file & compiling frequencies:
+- normal file reads correctly
+- empty file reads and leaves zeroes everywhere
+- non-plaintext files will try their best (put in an ELF)
+
+all new_ and free_ functions perform their duties correctly
+
+read_ltr puts stuff into the correct letter
+
+find_handedness does correct calculations
+
+find_casing does correct calculations
