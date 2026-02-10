@@ -14,10 +14,12 @@ Reads a text file and prints the relative frequencies of each English alphabet l
 Run the executable using:  
 `./qwerty [OPTIONS] [FILEPATH]`
 > FILEPATH is optional. If provided, it will be interpreted as a relative path.
-> If not, standard input will be read.  
+> If not, standard input will be read.
+
 -c, --case  
 > Specifies that the output should also contain information about the uppercase/
 > lowercase split of the text.
+
 --help
 > Print this message and exit.
   
